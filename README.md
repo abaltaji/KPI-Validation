@@ -48,8 +48,6 @@ The generated report contains four sheets:
 | **Version Comparison** | Color-coded diff against the previous version (green = added, yellow = modified, red = removed) |
 | **Data Validation** | Automated quality checks with Pass/Fail results for each KPI parameter |
 
-![Data Validation Sheet](Assets/image-321.png)
-
 ---
 
 ## Extracted KPI Parameters
